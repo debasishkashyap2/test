@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Creative Landing Page</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page">
+    <header class="nav">
+      <div class="nav-logo">just<span>test</span>.</div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+      <button class="nav-cta" id="themeToggle">Toggle theme</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Experimental playground</p>
+          <h1>A test website that looks like a real product.</h1>
+          <p class="hero-subtitle">
+            Built just for experimenting with layouts, colors, and ideas.
+            No real signup, no pressure—only pixels.
+          </p>
+          <div class="hero-actions">
+            <button class="btn primary" id="fakeStartBtn">Start fake project</button>
+            <button class="btn ghost" id="randomizeBtn">Randomize colors</button>
+          </div>
+          <p class="hero-note" id="heroNote">Nothing here is stored. It’s all pretend.</p>
+        </div>
+
+        <div class="hero-panel">
+          <div class="hero-card glass">
+            <div class="hero-card-header">
+              <span class="status-dot"></span>
+              <span class="status-text">Live preview</span>
+            </div>
+            <div class="hero-card-body">
+              <div class="preview-grid">
+                <div class="preview-tile tile-1"></div>
+                <div class="preview-tile tile-2"></div>
+                <div class="preview-tile tile-3"></div>
+                <div class="preview-tile tile-4"></div>
+              </div>
+              <p class="preview-caption">
+                Hover around, click the buttons, and see subtle animations.
+              </p>
+            </div>
+          </div>
+          <div class="hero-stat glass">
+            <div>
+              <span class="stat-label">Sessions</span>
+              <span class="stat-value" id="sessionCount">1,024</span>
+            </div>
+            <div>
+              <span class="stat-label">Mood</span>
+              <span class="stat-chip" id="moodChip">Curious</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="section-header">
+          <h2>What is this?</h2>
+          <p>This is a beautifully designed sandbox. Use it to test your browser, play with code, or just enjoy the visuals.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Clean layout</h3>
+            <p>A responsive, center-focused layout with good spacing and typography, designed to look like a real landing page.</p>
+          </div>
+          <div class="about-card">
+            <h3>Subtle motion</h3>
+            <p>Soft shadows, glassmorphism, and micro-interactions that respond when you hover or click around.</p>
+          </div>
+          <div class="about-card">
+            <h3>Safe to break</h3>
+            <p>Edit the HTML, CSS, or JS as much as you like. There’s no backend, no data, no signup—just experiments.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section features">
+        <div class="section-header">
+          <h2>Playground features</h2>
+          <p>Try interacting with the website like it’s a real product. Under the hood, it stays light and simple.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-pill">
+            <span class="dot"></span>
+            <div>
+              <h4>Light / dark toggle</h4>
+              <p>Switch themes and see how colors and contrast adapt instantly.</p>
+            </div>
+          </div>
+          <div class="feature-pill">
+            <span class="dot"></span>
+            <div>
+              <h4>Color randomizer</h4>
+              <p>Generate fresh accent colors with one click. Great for design inspiration.</p>
+            </div>
+          </div>
+          <div class="feature-pill">
+            <span class="dot"></span>
+            <div>
+              <h4>Animated tiles</h4>
+              <p>Hover over the preview tiles and watch them react with smooth transitions.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section gallery">
+        <div class="section-header">
+          <h2>Visual gallery</h2>
+          <p>Purely decorative cards to showcase gradients, layering, and depth.</p>
+        </div>
+        <div class="gallery-grid">
+          <article class="gallery-card glass">
+            <div class="badge">Gradient</div>
+            <div class="gallery-shape gallery-shape-1"></div>
+            <h3>Solar Mist</h3>
+            <p>A gentle blend of warm and cool tones, perfect for hero backgrounds.</p>
+          </article>
+          <article class="gallery-card glass">
+            <div class="badge">Focus</div>
+            <div class="gallery-shape gallery-shape-2"></div>
+            <h3>City Lights</h3>
+            <p>Soft neon accents with enough contrast to feel modern and crisp.</p>
+          </article>
+          <article class="gallery-card glass">
+            <div class="badge">Minimal</div>
+            <div class="gallery-shape gallery-shape-3"></div>
+            <h3>Quiet Ocean</h3>
+            <p>Muted blues and violets that keep attention on your content.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>justtest.site &mdash; a pretend product for real experiments.</p>
+      <p class="footer-sub">Open this file in your editor and start changing things.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
